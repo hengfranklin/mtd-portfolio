@@ -181,4 +181,4 @@ Side systems: **Vertex AI Custom Jobs** for burst H100 batches, **Cloud Schedule
 
 ## Contact
 
-If you're a recruiter or hiring manager and want to talk about this work in more depth, please reach out via [LinkedIn](https://www.linkedin.com/in/franklinheng/). Happy to walk through the architecture, the trade-offs, and the things that didn't make it into this README.
+If you're a recruiter or hiring manager and want to talk about this work in more depth, reach out at **heng.franklin@gmail.com**. Happy to walk through the architecture, the trade-offs, and the things that didn't make it into this README.

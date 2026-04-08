@@ -16,7 +16,7 @@ A user uploads a flat sketch of a garment, picks an apparel category, a wash / s
 
 ```
 Sketch  ─┐
-Prompt  ─┼─►  Preprocess  ─►  SDXL + ControlNet-Union + LoRA  ─►  Color-correct  ─►  Render
+Prompt  ─┼─►  Preprocess  ─►  SDXL + ControlNet-Union + LoRA  ─►  Render  ─►  Color-correct
 Hex     ─┘                              (TensorRT on H100)
 ```
 
